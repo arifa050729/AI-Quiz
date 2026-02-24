@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Inter-College Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="enterFullscreen(); startTimer();">
+
+<h2>AI Inter-College Quiz</h2>
+
+<div id="timer"></div>
+
+<form>
+
+<p>1. Which statement about overfitting is MOST accurate?</p>
+<input type="radio" name="q1" value="A"> A) Performs well on training but poorly on unseen data<br>
+<input type="radio" name="q1" value="B"> B) Poor on both<br>
+<input type="radio" name="q1" value="C"> C) Fewer parameters<br>
+<input type="radio" name="q1" value="D"> D) Ignores training<br>
+
+<p>2. Which improves generalization?</p>
+<input type="radio" name="q2" value="A"> A) Increasing complexity<br>
+<input type="radio" name="q2" value="B"> B) Reducing data<br>
+<input type="radio" name="q2" value="C"> C) Regularization<br>
+<input type="radio" name="q2" value="D"> D) Memorization<br>
+
+<p>3. In supervised learning, what is required?</p>
+<input type="radio" name="q3" value="A"> A) Only input<br>
+<input type="radio" name="q3" value="B"> B) Only output<br>
+<input type="radio" name="q3" value="C"> C) Input-output pairs<br>
+<input type="radio" name="q3" value="D"> D) No data<br>
+
+<p>4. Best suited for classification?</p>
+<input type="radio" name="q4" value="A"> A) Linear Regression<br>
+<input type="radio" name="q4" value="B"> B) K-Means<br>
+<input type="radio" name="q4" value="C"> C) Decision Tree<br>
+<input type="radio" name="q4" value="D"> D) PCA<br>
+
+<p>5. Confusion matrix measures?</p>
+<input type="radio" name="q5" value="A"> A) Speed<br>
+<input type="radio" name="q5" value="B"> B) Prediction correctness<br>
+<input type="radio" name="q5" value="C"> C) Size<br>
+<input type="radio" name="q5" value="D"> D) Learning rate<br>
+
+<p>6. LinearRegression output?</p>
+<input type="radio" name="q6" value="A"> A) 6<br>
+<input type="radio" name="q6" value="B"> B) 8<br>
+<input type="radio" name="q6" value="C"> C) 4<br>
+<input type="radio" name="q6" value="D"> D) Error<br>
+
+<p>7. NumPy a*b output?</p>
+<input type="radio" name="q7" value="A"> A) [5,7,9]<br>
+<input type="radio" name="q7" value="B"> B) [4,10,18]<br>
+<input type="radio" name="q7" value="C"> C) Error<br>
+<input type="radio" name="q7" value="D"> D) Merge<br>
+
+<p>8. KMeans cluster centers?</p>
+<input type="radio" name="q8" value="A"> A) 2<br>
+<input type="radio" name="q8" value="B"> B) 4<br>
+<input type="radio" name="q8" value="C"> C) 1<br>
+<input type="radio" name="q8" value="D"> D) Error<br>
+
+<p>9. df.shape output?</p>
+<input type="radio" name="q9" value="A"> A) (2,3)<br>
+<input type="radio" name="q9" value="B"> B) (3,2)<br>
+<input type="radio" name="q9" value="C"> C) (1,6)<br>
+<input type="radio" name="q9" value="D"> D) Error<br>
+
+<p>10. Mean after StandardScaler?</p>
+<input type="radio" name="q10" value="A"> A) 1<br>
+<input type="radio" name="q10" value="B"> B) 0<br>
+<input type="radio" name="q10" value="C"> C) 2<br>
+<input type="radio" name="q10" value="D"> D) Error<br>
+
+<p>11. K-Means is?</p>
+<input type="radio" name="q11" value="A"> A) Supervised<br>
+<input type="radio" name="q11" value="B"> B) Labeled<br>
+<input type="radio" name="q11" value="C"> C) Minimizes cluster variance<br>
+<input type="radio" name="q11" value="D"> D) Regression only<br>
+
+<p>12. NOT a type of ML?</p>
+<input type="radio" name="q12" value="A"> A) Supervised<br>
+<input type="radio" name="q12" value="B"> B) Unsupervised<br>
+<input type="radio" name="q12" value="C"> C) Reinforcement<br>
+<input type="radio" name="q12" value="D"> D) Deterministic<br>
+
+<p>13. High learning rate causes?</p>
+<input type="radio" name="q13" value="A"> A) Slow convergence<br>
+<input type="radio" name="q13" value="B"> B) Divergence<br>
+<input type="radio" name="q13" value="C"> C) Accuracy boost<br>
+<input type="radio" name="q13" value="D"> D) No effect<br>
+
+<p>14. Metric for classification?</p>
+<input type="radio" name="q14" value="A"> A) MSE<br>
+<input type="radio" name="q14" value="B"> B) Accuracy<br>
+<input type="radio" name="q14" value="C"> C) R2<br>
+<input type="radio" name="q14" value="D"> D) Mean<br>
+
+<p>15. Deep learning framework?</p>
+<input type="radio" name="q15" value="A"> A) NumPy<br>
+<input type="radio" name="q15" value="B"> B) Pandas<br>
+<input type="radio" name="q15" value="C"> C) TensorFlow<br>
+<input type="radio" name="q15" value="D"> D) Matplotlib<br>
+
+<p>16. 100% train & 50% test accuracy?</p>
+<input type="radio" name="q16" value="A"> A) Underfitting<br>
+<input type="radio" name="q16" value="B"> B) Overfitting<br>
+<input type="radio" name="q16" value="C"> C) Balanced<br>
+<input type="radio" name="q16" value="D"> D) Perfect<br>
+
+<p>17. Common dataset split?</p>
+<input type="radio" name="q17" value="A"> A) 90-10<br>
+<input type="radio" name="q17" value="B"> B) 50-50<br>
+<input type="radio" name="q17" value="C"> C) 70-30<br>
+<input type="radio" name="q17" value="D"> D) 100-0<br>
+
+<p>18. Neural networks require?</p>
+<input type="radio" name="q18" value="A"> A) Linear only<br>
+<input type="radio" name="q18" value="B"> B) No overfit<br>
+<input type="radio" name="q18" value="C"> C) Activation functions<br>
+<input type="radio" name="q18" value="D"> D) Images only<br>
+
+<p>19. Reduces overfitting?</p>
+<input type="radio" name="q19" value="A"> A) Noise<br>
+<input type="radio" name="q19" value="B"> B) Dropout<br>
+<input type="radio" name="q19" value="C"> C) Remove data<br>
+<input type="radio" name="q19" value="D"> D) Infinite epochs<br>
+
+<p>20. Data visualization library?</p>
+<input type="radio" name="q20" value="A"> A) NumPy<br>
+<input type="radio" name="q20" value="B"> B) Pandas<br>
+<input type="radio" name="q20" value="C"> C) Matplotlib<br>
+<input type="radio" name="q20" value="D"> D) Sklearn<br>
+
+<br><br>
+
+<button type="button" onclick="submitQuiz()">Submit Quiz</button>
+
+</form>
+
+<script src="script.js"></script>
+
+</body>
+</html>
